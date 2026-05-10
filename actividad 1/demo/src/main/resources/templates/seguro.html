@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Hash Seguro</title>
+</head>
+<body>
+
+<h2>Hash Seguro (bcrypt)</h2>
+
+<form method="post">
+    <input type="password" name="password" placeholder="Contraseña" required>
+    <button type="submit">Generar Hash</button>
+</form>
+
+<h3>Resultado:</h3>
+<p th:text="${hash}"></p>
+
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Laboratorio XSS</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <h1>Laboratorio XSS</h1>
+
+  <div class="box">
+    <h2>Formulario Seguro</h2>
+
+    <form action="/seguro" method="POST">
+      <input type="text" name="mensaje" placeholder="Escribe algo">
+      <button type="submit">Enviar Seguro</button>
+    </form>
+  </div>
+
+  <div class="box">
+    <h2>Formulario Vulnerable</h2>
+
+    <form action="/vulnerable" method="POST">
+      <input type="text" name="mensaje" placeholder="Escribe algo">
+      <button type="submit">Enviar Vulnerable</button>
+    </form>
+  </div>
+
+</div>
+
+</body>
+</html>
